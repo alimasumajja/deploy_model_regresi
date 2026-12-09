@@ -1,0 +1,78 @@
+{
+  "judul_aplikasi": "Prediksi Rating Kepuasan Pelanggan Supermarket",
+  "target": "Rating",
+  "label_target": "Rating kepuasan pelanggan",
+  "satuan_target": "Poin (skala 1-10)",
+  "kolom_numerik": [
+    "Unit price",
+    "Quantity",
+    "Tax 5%",
+    "Sales",
+    "cogs",
+    "gross margin percentage",
+    "gross income"
+  ],
+  "kolom_kategorik": [],
+  "kategori_opsi": {},
+  "rentang_numerik": {
+    "Unit price": {
+      "min": 10.08,
+      "max": 99.96,
+      "median": 54.7,
+      "bulat": false
+    },
+    "Quantity": {
+      "min": 1.0,
+      "max": 10.0,
+      "median": 5.0,
+      "bulat": true
+    },
+    "Tax 5%": {
+      "min": 0.6045,
+      "max": 49.65,
+      "median": 12.076,
+      "bulat": false
+    },
+    "Sales": {
+      "min": 12.6945,
+      "max": 1042.65,
+      "median": 253.596,
+      "bulat": false
+    },
+    "cogs": {
+      "min": 12.09,
+      "max": 993.0,
+      "median": 241.51999999999998,
+      "bulat": false
+    },
+    "gross margin percentage": {
+      "min": 4.761904762,
+      "max": 4.761904762,
+      "median": 4.761904762,
+      "bulat": false
+    },
+    "gross income": {
+      "min": 0.6045,
+      "max": 49.65,
+      "median": 12.076,
+      "bulat": false
+    }
+  },
+  "label_kolom": {
+    "Unit price": "Harga satuan (USD)",
+    "Quantity": "Jumlah barang dibeli",
+    "Tax 5%": "Pajak 5% (USD)",
+    "Sales": "Total penjualan (USD)",
+    "cogs": "Harga pokok penjualan / COGS (USD)",
+    "gross margin percentage": "Persentase margin kotor (%)",
+    "gross income": "Laba kotor (USD)"
+  },
+  "metrik_uji": {
+    "mae": 1.514840722612923,
+    "rmse": 1.7532834395160175,
+    "r2": -0.0020219112331694156
+  },
+  "sumber_dataset": "https://www.kaggle.com/datasets/faresashraf1001/supermarket-sales",
+  "versi_sklearn": "1.9.1",
+  "tanggal_latih": "2026-12-04"
+}
